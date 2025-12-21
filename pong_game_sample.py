@@ -62,10 +62,13 @@ def update():
 
 
 def draw():
+    
     pyxel.cls(0)
-
+    pyxel.text(20, 10, "homerundarby", 7)
+    pyxel.line(1,95,100,190,7)
     pyxel.circ(W/2,H,W/2+45,7)
     pyxel.circ(W/2,H,W/2+42,0)
+    
 
     # パドル
     pyxel.blt(pad_x, pad_y, 0, pad_u, pad_v, pad_w, pad_h, 0)
